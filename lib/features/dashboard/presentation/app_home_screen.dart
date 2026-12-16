@@ -21,9 +21,9 @@ class _AppHomeScreenState extends State<AppHomeScreen> {
       primaryField: 'title',
       secondaryFields: ['author', 'isbn', 'availableCopies'],
       idField: 'bookId',
-      createEndpoint: '/api/Library/CreateBook',
-      updateEndpoint: '/api/Library/UpdateBook',
-      deleteEndpoint: '/api/Library/DeleteBook',
+      createEndpoint: '/api/Library/Books',
+      updateEndpoint: '/api/Library/Books',
+      deleteEndpoint: '/api/Library/Books',
       formFields: [
         CrudFieldSpec(key: 'title', label: 'Book Title'),
         CrudFieldSpec(key: 'author', label: 'Author'),
