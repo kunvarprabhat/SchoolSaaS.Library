@@ -1,6 +1,6 @@
 {
-    "name": "school_saas_library",
-    "short_name": "school_saas_library",
+    "name": "Vidyasetu Library",
+    "short_name": "Vidyasetu Library",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
