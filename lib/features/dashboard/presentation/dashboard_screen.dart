@@ -75,6 +75,15 @@ class AppDashboardScreen extends ConsumerWidget {
         ModuleTile(title: 'Issue / Return', subtitle: 'Issued books & returns', icon: Icons.swap_horiz_rounded, color: brandColor, onTap: () => onOpenModule(1)),
         ModuleTile(title: 'Fines', subtitle: 'Overdue fine management', icon: Icons.gavel_rounded, color: brandColor, onTap: () => onOpenModule(2)),
         ModuleTile(title: 'Inventory', subtitle: 'RFID kiosk & stock status', icon: Icons.inventory_2_rounded, color: brandColor, onTap: () => onOpenModule(3)),
+        ModuleTile(title: 'Categories', subtitle: 'Book genres & shelves', icon: Icons.category_rounded, color: brandColor, onTap: () => onOpenModule(4)),
+        ModuleTile(title: 'Authors', subtitle: 'Author directory', icon: Icons.person_outline_rounded, color: brandColor, onTap: () => onOpenModule(5)),
+        ModuleTile(title: 'Publishers', subtitle: 'Publishing houses', icon: Icons.apartment_rounded, color: brandColor, onTap: () => onOpenModule(6)),
+        ModuleTile(title: 'Vendors', subtitle: 'Book suppliers & procurement', icon: Icons.storefront_rounded, color: brandColor, onTap: () => onOpenModule(7)),
+        ModuleTile(title: 'Members', subtitle: 'Library cards & members', icon: Icons.card_membership_rounded, color: brandColor, onTap: () => onOpenModule(8)),
+        ModuleTile(title: 'Reservations', subtitle: 'Book holds & queue', icon: Icons.bookmark_added_rounded, color: brandColor, onTap: () => onOpenModule(9)),
+        ModuleTile(title: 'OPAC Catalog', subtitle: 'Public search catalog', icon: Icons.manage_search_rounded, color: brandColor, onTap: () => onOpenModule(10)),
+        ModuleTile(title: 'Fine Rules', subtitle: 'Late fee & grace rules', icon: Icons.rule_rounded, color: brandColor, onTap: () => onOpenModule(11)),
+        ModuleTile(title: 'Digital Library', subtitle: 'E-books, PDFs & media', icon: Icons.picture_as_pdf_rounded, color: brandColor, onTap: () => onOpenModule(12)),
       ],
     );
   }
